@@ -1,0 +1,10 @@
+services:
+  app:
+    image: gotson/komga:1.30.2
+    restart: unless-stopped
+    ports:
+      - "25600:25600"
+    volumes:
+      - ./app-data:./app-data:/config
+    security_opt:
+      - no-new-privileges:true
